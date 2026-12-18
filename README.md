@@ -49,4 +49,4 @@ The project demonstrates:
 The application uses a CSV file named `students.csv` to store student records and grades. Records are loaded when the application starts and saved when changes are made.
 
 ## 8. Author
-Student Grade Management System – University Project.
+Charles Mwangi Ndungu.
